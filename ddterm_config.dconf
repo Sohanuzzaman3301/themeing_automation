@@ -1,4 +1,20 @@
 [/]
+background-color='#101010101010'
+background-opacity=0.97999999999999998
+bold-color='#F2F2F2F2F2F2'
+bold-color-same-as-fg=true
+bold-is-bright=false
+cursor-background-color='#F2F2F2F2F2F2'
+cursor-colors-set=true
+cursor-foreground-color='#101010101010'
+foreground-color='#F2F2F2F2F2F2'
+highlight-background-color='#000000'
+highlight-colors-set=false
+highlight-foreground-color='#ffffff'
+palette=['#303030303030', '#E1E132321A1A', '#6A6AB0B01717', '#FFFFC0C00505', '#00004F4F9E9E', '#ECEC00004848', '#2A2AA7A7E7E7', '#F2F2F2F2F2F2', '#5D5D5D5D5D5D', '#FFFF36361E1E', '#7B7BC9C91F1F', '#FFFFD0D00A0A', '#00007171FFFF', '#FFFF1D1D6262', '#4B4BB8B8FDFD', '#A0A02020F0F0']
 panel-icon-type='none'
 tab-policy='automatic'
+use-theme-colors=false
+window-maximize=false
 window-position='right'
+window-size=1.0
